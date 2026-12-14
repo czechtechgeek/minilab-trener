@@ -62,8 +62,26 @@ class TestStatic:
         resolve outside the prefix and the page would come up unstyled."""
         html = client.get("/").get_data(as_text=True)
         assert 'href="/style.css"' not in html
-        assert 'src="app.js"' in html
-        assert 'src="vendor/Tone.js"' in html
+        assert 'src="app.js' in html
+        assert 'src="vendor/Tone.js' in html
+
+    def test_assets_carry_a_version_to_bust_caches(self, client):
+        # An add-on that updated while the ingress/webview kept the old CSS
+        # was exactly the bug: the page loaded, the stale stylesheet hid
+        # nothing, and the modal covered the screen.
+        html = client.get("/").get_data(as_text=True)
+        assert "style.css?v=" in html
+        assert "app.js?v=" in html
+        assert "vendor/Tone.js?v=" in html
+
+    def test_html_is_not_stored_by_the_browser(self, client):
+        r = client.get("/")
+        assert "no-store" in r.headers.get("Cache-Control", "")
+
+    def test_css_and_js_revalidate_via_etag(self, client):
+        for path in ("/style.css", "/app.js"):
+            r = client.get(path)
+            assert "no-cache" in r.headers.get("Cache-Control", ""), path
 
 
 class TestPlan:

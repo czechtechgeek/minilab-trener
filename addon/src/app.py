@@ -219,6 +219,19 @@ def create_app(db_path: str | None = None) -> Flask:
         db.record_midi_import(conn, name, utcnow())
         return jsonify({"ok": True})
 
+    @app.after_request
+    def cache_headers(response):
+        # HA's ingress is a proxy and the companion-app webview caches hard.
+        # Without this an add-on update kept rendering the old CSS/JS until a
+        # hard reload. HTML must not be stored at all; JS and CSS revalidate
+        # through ETag (cheap 304) - and index.html also carries ?v=<version>.
+        ctype = response.headers.get("Content-Type", "")
+        if "text/html" in ctype:
+            response.headers["Cache-Control"] = "no-store"
+        elif "javascript" in ctype or "text/css" in ctype:
+            response.headers["Cache-Control"] = "no-cache"
+        return response
+
     return app
 
 

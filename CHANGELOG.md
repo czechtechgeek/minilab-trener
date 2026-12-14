@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 — 2026-12-14
+
+### Fixed
+- Stale assets after an add-on update: the ingress/webview kept the old
+  stylesheet, so the broken overlay stayed until a hard reload. Static links
+  now carry ?v=<version> and responses send Cache-Control (html: no-store,
+  css/js: no-cache with ETag revalidation).
+
 ## 0.1.1 — 2026-12-14
 
 ### Fixed
