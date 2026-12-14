@@ -18,6 +18,11 @@
 
 * { box-sizing: border-box; }
 
+/* The [hidden] attribute only hides something if CSS does not give the element
+   its own display value. .sheet is display:grid, so without this rule the
+   stats overlay was visible from page load and covered every click. */
+[hidden] { display: none !important; }
+
 html, body {
   margin: 0;
   height: 100%;

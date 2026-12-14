@@ -1,5 +1,5 @@
 name: "MiniLab trenér"
-version: "0.1.0"
+version: "0.1.1"
 slug: "minilab-trener"
 description: "Výukový trenér na klávesy pro Arturia MiniLab 3 - dětské písničky, akordy a arpeggiator."
 url: "https://github.com/czechtechgeek/minilab-trener"

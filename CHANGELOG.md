@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 — 2026-12-14
+
+### Fixed
+- The stats overlay (`.sheet`, display:grid in CSS) was visible from page load
+  because the `hidden` attribute was overridden by the stylesheet rule, and it
+  covered the whole screen - nothing on the page could be clicked. Added a
+  global `[hidden] { display: none !important; }`.
+
 ## 0.1.0 — 2026-12-14
 
 First working version.
