@@ -1,0 +1,396 @@
+{
+ "_note": "Tréninkový plán. Každá lekce má 'mode', podle kterého se appka rozhodne, co má hráč dělat. 'why' se zobrazuje nad lekcí - začátečník musí vědět, proč to cvičí.",
+ "_modes": {
+  "scale": "Appka vygeneruje stupnici z 'root' a 'scale_type'.",
+  "notes": "Explicitní posloupnost not v 'notes', hraje se v 'wait' režimu.",
+  "song": "Celá písnička podle 'song_id'.",
+  "function": "Nácvik funkce MiniLabu. Appka ukáže kroky a pozná z MIDI, co se dá; zbytek potvrdí hráč.",
+  "free": "Volná hra - do lekce se nepočítá skóre, jen se u toho seznámí s nástrojem."
+ },
+ "modules": [
+  {
+   "id": "m0",
+   "title": "Usazení",
+   "icon": "hand",
+   "goal": "Vědět, kde je C, jak držet ruku a co je na MiniLabu co.",
+   "lessons": [
+    {
+     "id": "m0-l1",
+     "title": "Kde je C",
+     "why": "Na klávesách se všechno orientuje podle C. Když najdeš C, najdeš i všechno ostatní.",
+     "mode": "notes",
+     "hands": "right",
+     "notes": ["C4", "C4", "C4", "C4"],
+     "note_count": 4
+    },
+    {
+     "id": "m0-l2",
+     "title": "Pět prstů pod sebou",
+     "why": "První pozice na klávesách: palec na C, každý prst o jednu bílou výš.",
+     "mode": "scale",
+     "hands": "right",
+     "root": "C4",
+     "scale_type": "major",
+     "octaves": 1,
+     "note_count": 8
+    },
+    {
+     "id": "m0-l3",
+     "title": "Prohlídka MiniLabu",
+     "why": "Než začneš hrát, musíš vědět, čím hraješ. Bez toho budeš měsíc obcházet půlku nástroje.",
+     "mode": "function",
+     "function": "tour",
+     "hands": "right",
+     "note_count": 1
+    },
+    {
+     "id": "m0-l4",
+     "title": "Zkouška zvuku",
+     "why": "Ať slyšíš, co z toho leze, než se začneš učit noty.",
+     "mode": "free",
+     "hands": "right",
+     "note_count": 1
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "title": "První tóny",
+   "icon": "music-note",
+   "goal": "Zahrát notu podle jména, ne podle toho, kde je na obrázku.",
+   "lessons": [
+    {
+     "id": "m1-l1",
+     "title": "Najdi notu",
+     "why": "Rozpoznat notu podle jména je základní dovednost. Bez ní se každá písnička učíš nazpaměť.",
+     "mode": "notes",
+     "hands": "right",
+     "notes": ["C4", "D4", "E4", "C4", "E4", "D4", "C4", "C4"],
+     "note_count": 8
+    },
+    {
+     "id": "m1-l2",
+     "title": "Nahoru a dolů",
+     "why": "Naučíš ruku, že nahoru a dolů není totéž.",
+     "mode": "scale",
+     "hands": "right",
+     "root": "C4",
+     "scale_type": "major",
+     "octaves": 1,
+     "note_count": 8
+    },
+    {
+     "id": "m1-l3",
+     "title": "Octáva na MiniLabu",
+     "why": "Osmadvacet kláves je málo. Oct+ a Oct- ti dají celý rozsah, ale jen když je umíš vrátit zpátky.",
+     "mode": "function",
+     "function": "octave",
+     "hands": "right",
+     "note_count": 4
+    },
+    {
+     "id": "m1-l4",
+     "title": "Transpozice",
+     "why": "Shift + Oct± posune klávesnici po půltónech. Jedna písnička se pak hraje v libovolné tónině.",
+     "mode": "function",
+     "function": "transpose",
+     "hands": "right",
+     "note_count": 4
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "První písnička",
+   "icon": "star",
+   "goal": "Zahrát písničku od začátku do konce, i s chybami.",
+   "lessons": [
+    {
+     "id": "m2-l1",
+     "title": "Skákal pes",
+     "why": "Nejkratší písnička v sadě a hraje se skoro celá na pěti tónech, které už znáš.",
+     "mode": "song",
+     "song_id": "skakal-pes",
+     "hands": "right",
+     "note_count": 24
+    },
+    {
+     "id": "m2-l2",
+     "title": "Kočka leze dírou",
+     "why": "Delší, ale pořád v pěti tónech. Má dvě zakončení - než se vrátíš na začátek, všimni si toho.",
+     "mode": "song",
+     "song_id": "kocka-leze-dirou",
+     "hands": "right",
+     "note_count": 30
+    },
+    {
+     "id": "m2-l3",
+     "title": "Dvě písničky po sobě",
+     "why": "Zahrát jednu písničku je náhoda. Zahrát dvě za sebou znamená, že to umíš.",
+     "mode": "song",
+     "song_id": "bezi-liska",
+     "hands": "right",
+     "note_count": 28
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Rytmus",
+   "icon": "metronome",
+   "goal": "Držet tempo a poznat, kdy se rozpadá.",
+   "lessons": [
+    {
+     "id": "m3-l1",
+     "title": "Rovné čtvrtky",
+     "why": "Pomalé tempo a rovné noty. Tady jde jen o to trefit se do doby.",
+     "mode": "notes",
+     "hands": "right",
+     "notes": ["C4", "D4", "E4", "F4", "E4", "D4", "C4", "C4"],
+     "tempo": 60,
+     "note_count": 8
+    },
+    {
+     "id": "m3-l2",
+     "title": "Osminy",
+     "why": "Dvakrát rychleji. Než zrychlíš, ověř si, že to zvládáš pomalu bez jediné chyby.",
+     "mode": "notes",
+     "hands": "right",
+     "notes": ["C4", "C4", "D4", "D4", "E4", "E4", "F4", "F4", "E4", "E4", "D4", "D4", "C4", "C4", "C4", "C4"],
+     "tempo": 80,
+     "note_count": 16
+    },
+    {
+     "id": "m3-l3",
+     "title": "Metronom",
+     "why": "Přestat poslouchat sebe a začít poslouchat dobu. Tohle je ta část, co bolí.",
+     "mode": "song",
+     "song_id": "prsi-prsi",
+     "hands": "right",
+     "metronome": true,
+     "note_count": 44
+    },
+    {
+     "id": "m3-l4",
+     "title": "Tap tempo",
+     "why": "Když si nejsi jistý tempem, MiniLab si ho nechá vyklepat. Shift + Pad 8, aspoň čtyřikrát.",
+     "mode": "function",
+     "function": "tap-tempo",
+     "hands": "right",
+     "note_count": 4
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "Akordy",
+   "icon": "layers",
+   "goal": "Zahrát tři tóny současně a použít Chord Mode.",
+   "lessons": [
+    {
+     "id": "m4-l1",
+     "title": "Tři tóny současně",
+     "why": "Akord je jen tři noty naráz. Ruka se to musí naučit jako jeden pohyb, ne jako tři.",
+     "mode": "notes",
+     "hands": "right",
+     "notes": ["C4+E4+G4", "F4+A4+C5", "G4+B4+D5", "C4+E4+G4"],
+     "note_count": 4
+    },
+    {
+     "id": "m4-l2",
+     "title": "Chord Mode",
+     "why": "MiniLab umí z jednoho prstu zahrát celý akord. Shift + podržet Hold a akord nahraj.",
+     "mode": "function",
+     "function": "chord-mode",
+     "hands": "right",
+     "note_count": 6
+    },
+    {
+     "id": "m4-l3",
+     "title": "Hold",
+     "why": "Hold drží jen noty, které držíš současně - na rozdíl od sustain pedálu. Chová se jinak, než čekáš.",
+     "mode": "function",
+     "function": "hold",
+     "hands": "right",
+     "note_count": 6
+    },
+    {
+     "id": "m4-l4",
+     "title": "Akordy doleva",
+     "why": "Levá ruka drží harmonii. Zahraj bas a nech melodií plynout nahoru.",
+     "mode": "notes",
+     "hands": "both",
+     "notes": ["C3", "C4+E4+G4", "G3", "C4+E4+G4", "F3", "F4+A4+C5", "G3", "G4+B4+D5"],
+     "note_count": 8
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "Arpeggiator",
+   "icon": "repeat",
+   "goal": "Osvojit všech osm parametrů arpeggiatoru.",
+   "lessons": [
+    {
+     "id": "m5-l1",
+     "title": "Zapnout a vypnout",
+     "why": "Shift + Pad 1. Zelenomodrá = zapnuto, tmavě modrá = vypnuto. Než začneš ladit, musíš to umět najít po tmě.",
+     "mode": "function",
+     "function": "arp-on-off",
+     "hands": "right",
+     "note_count": 4
+    },
+    {
+     "id": "m5-l2",
+     "title": "Osm knobů",
+     "why": "Shift + podržet Pad 1 = editační režim a osm knobů ovládá osm parametrů. To je celý trik.",
+     "mode": "function",
+     "function": "arp-knobs",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m5-l3",
+     "title": "Mode, Division, Swing",
+     "why": "Tohle z arpeggia dělá hudbu místo cvičení. Up, Down, Inc, Exc, Rand, Order.",
+     "mode": "function",
+     "function": "arp-mode",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m5-l4",
+     "title": "Arpeggio s Chord Mode",
+     "why": "Chord Mode + arpeggiator + Hold: hraješ jednou rukou a měníš tóninu jedním prstem. Tohle je odměna za celý modul.",
+     "mode": "function",
+     "function": "arp-chord-hold",
+     "hands": "both",
+     "note_count": 10
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "Pady a bicí",
+   "icon": "grid",
+   "goal": "Ovládat všech 16 padů ve dvou bankách.",
+   "lessons": [
+    {
+     "id": "m6-l1",
+     "title": "Osm padů",
+     "why": "Pady posílají noty 36-43 na kanálu 10. Na bicí soupravě to jsou kopák, virbl a hatky.",
+     "mode": "function",
+     "function": "pads-bank-a",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m6-l2",
+     "title": "Banka B",
+     "why": "Shift + Pad 2 přepne druhou banku, noty 44-51. Dohromady 16 zvuků pod rukama.",
+     "mode": "function",
+     "function": "pads-bank-b",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m6-l3",
+     "title": "Rytmus na padech",
+     "why": "Základní beat: kopák na 1 a 3, virbl na 2 a 4. Pady jsou citlivé na sílu, použij ji.",
+     "mode": "function",
+     "function": "pads-beat",
+     "hands": "right",
+     "note_count": 16
+    },
+    {
+     "id": "m6-l4",
+     "title": "Pady při hraní",
+     "why": "Arpeggiator pady nespouští - bicí si tak drží vlastní cestu a můžeš hrát obojí naráz.",
+     "mode": "function",
+     "function": "pads-with-keys",
+     "hands": "both",
+     "note_count": 12
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "title": "Fadery a knoby",
+   "icon": "sliders",
+   "goal": "Měnit zvuk za pochodu, ne v nastavení.",
+   "lessons": [
+    {
+     "id": "m7-l1",
+     "title": "Fadery",
+     "why": "Čtyři fadery na dynamiku a barvu. Hrát potichu a přidat je stejná dovednost jako správná nota.",
+     "mode": "function",
+     "function": "faders",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m7-l2",
+     "title": "Knoby",
+     "why": "Osm knobů na parametry nástroje. V ARTURIA režimu se samy namapují.",
+     "mode": "function",
+     "function": "knobs",
+     "hands": "right",
+     "note_count": 8
+    },
+    {
+     "id": "m7-l3",
+     "title": "Dotykové pásky",
+     "why": "Levý pásek se vrací sám (pitch bend), pravý zůstane tam, kde ho necháš (modulace). Rozdíl je zásadní.",
+     "mode": "function",
+     "function": "touch-strips",
+     "hands": "right",
+     "note_count": 6
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "title": "Repertoár",
+   "icon": "trophy",
+   "goal": "Zahrát celé písničky oběma rukama a přidat si vlastní.",
+   "lessons": [
+    {
+     "id": "m8-l1",
+     "title": "Obě ruce",
+     "why": "Levá drží bas, pravá melodii. Nejdřív zvlášť, pak dohromady pomalu, teprve pak v tempu.",
+     "mode": "song",
+     "song_id": "travicka-zelena",
+     "hands": "both",
+     "note_count": 56
+    },
+    {
+     "id": "m8-l2",
+     "title": "Když jsem já sloužil",
+     "why": "Delší písnička s opakováním. Udržíš pozornost i formu.",
+     "mode": "song",
+     "song_id": "kdyz-jsem-slouzil",
+     "hands": "both",
+     "note_count": 43
+    },
+    {
+     "id": "m8-l3",
+     "title": "Vyletěla holubička",
+     "why": "Pomalá a zpěvná. Ideální na dynamiku z faderů.",
+     "mode": "song",
+     "song_id": "vyletela-holubicka",
+     "hands": "both",
+     "note_count": 36
+    },
+    {
+     "id": "m8-l4",
+     "title": "Vlastní cover",
+     "why": "Nahraj si MIDI, které chceš umět. Tohle je důvod, proč to celé děláš.",
+     "mode": "function",
+     "function": "import-midi",
+     "hands": "both",
+     "note_count": 4
+    }
+   ]
+  }
+ ]
+}

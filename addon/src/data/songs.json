@@ -1,0 +1,2153 @@
+{
+ "generator": "tools/fetch_songs.py",
+ "source": "https://noticky.net",
+ "license_note": "Traditional Czech songs, public domain. Only the melody line (note names, onsets, durations) was taken; no source file is included. Verified against the source on the date of the run.",
+ "songs": [
+  {
+   "id": "skakal-pes",
+   "title": "Skákal pes",
+   "source_slug": "skakal-pes",
+   "key": "C",
+   "tempo": 116,
+   "level": 1,
+   "hands": "right",
+   "beats_per_measure": 2.0,
+   "total_beats": 16.0,
+   "notes": [
+    {
+     "pitch": "G4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 1.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 2.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 2.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 3.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 6.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 7.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 8.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 8.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 9.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 10.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 10.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E4",
+     "start": 15.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Ská-kal pes přes o-ves, přes ze-le-nou lou-ku,",
+    "šel za ním my-sli-vec, pé-ro na klo-bou-ku."
+   ]
+  },
+  {
+   "id": "kocka-leze-dirou",
+   "title": "Kočka leze dírou",
+   "source_slug": "kocka-leze-dirou",
+   "key": "C",
+   "tempo": 112,
+   "level": 1,
+   "hands": "right",
+   "beats_per_measure": 2.0,
+   "total_beats": 28.0,
+   "notes": [
+    {
+     "pitch": "C4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 1.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 1.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 2.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 3.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 4.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 5.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 6.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "A4",
+     "start": 8.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 9.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 10.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "F4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E4",
+     "start": 15.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 16.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 17.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 18.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "F4",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 22.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E4",
+     "start": 23.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 24.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 25.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C4",
+     "start": 26.0,
+     "duration": 2.0
+    }
+   ],
+   "lyrics": [
+    "Ko-čka le-ze dí-rou, pes o-knem, pes o-knem,",
+    "ne-bu-de-li pr-šet, ne-zmok-nem, nem."
+   ]
+  },
+  {
+   "id": "ja-do-lesa",
+   "title": "Já do lesa nepojedu",
+   "source_slug": "ja-do-lesa-nepojedu",
+   "key": "F",
+   "tempo": 120,
+   "level": 1,
+   "hands": "right",
+   "beats_per_measure": 3.0,
+   "total_beats": 48.0,
+   "notes": [
+    {
+     "pitch": "F4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 1.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 2.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F5",
+     "start": 3.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F5",
+     "start": 3.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 4.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 5.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 6.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 6.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 7.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 8.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 9.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 9.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 10.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 13.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F5",
+     "start": 15.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F5",
+     "start": 15.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 16.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 17.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 18.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 18.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 19.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 20.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 22.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 24.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 24.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 25.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 26.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 27.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 27.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 28.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 29.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 30.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 30.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 31.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 32.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 33.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 33.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 34.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 36.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 36.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 37.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 38.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F5",
+     "start": 39.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F5",
+     "start": 39.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 40.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 41.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 42.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 42.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 43.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 44.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 45.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 45.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 46.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Já do le-sa ne-po-je-du, já do le-sa ne-pů-jdu,",
+    "kdy-by na mne haj-ný při-šel, on by mně vzal se-ky-ru:",
+    "se-ky-ra je za dva zla-tý a to-půr-ko za to-lar;",
+    "kdy-by na mě haj-ný při-šel, on by mně to vše-cko vzal."
+   ]
+  },
+  {
+   "id": "bezi-liska",
+   "title": "Běží liška k Táboru",
+   "source_slug": "bezi-liska-k-taboru",
+   "key": "G",
+   "tempo": 104,
+   "level": 2,
+   "hands": "right",
+   "beats_per_measure": 2.0,
+   "total_beats": 16.0,
+   "notes": [
+    {
+     "pitch": "G4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 1.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 1.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 2.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 3.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 3.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 6.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 7.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 7.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 8.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 8.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 9.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 9.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 10.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 10.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 14.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 14.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 15.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Bě-ží li-ška k~Tá-bo-ru, ne-se py-tel zá-zvo-ru;",
+    "běž, za-jí-čku, běž za ní, po-ber jí to ko-ře-ní!"
+   ]
+  },
+  {
+   "id": "holka-modrooka",
+   "title": "Holka modrooká",
+   "source_slug": "holka-modrooka",
+   "key": "G",
+   "tempo": 96,
+   "level": 2,
+   "hands": "right",
+   "beats_per_measure": 2.0,
+   "total_beats": 32.0,
+   "notes": [
+    {
+     "pitch": "B4",
+     "start": 0.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E5",
+     "start": 1.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 2.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 2.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 3.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 3.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 6.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 6.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 7.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 7.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 8.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E5",
+     "start": 9.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 10.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 10.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 11.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 11.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 16.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 16.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 17.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 17.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 18.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 18.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 19.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 19.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 22.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 22.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 23.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 23.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 24.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E5",
+     "start": 25.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 26.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 26.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 27.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 27.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 28.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 28.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 29.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 29.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 30.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Hol-ka mo-dro-o-ká, ne-se-dá-vej u po-to-ka,",
+    "hol-ka mo-dro-o-ká, ne-se-dá-vej tam.",
+    "V~po-to-ce je vel-ká vo-da, vez-me-li tě, bu-de ško-da;",
+    "hol-ka mo-dro-o-ká, ne-se-dá-vej tam."
+   ]
+  },
+  {
+   "id": "prsi-prsi",
+   "title": "Prší, prší",
+   "source_slug": "prsi-prsi",
+   "key": "C",
+   "tempo": 108,
+   "level": 2,
+   "hands": "right",
+   "beats_per_measure": 2.0,
+   "total_beats": 24.0,
+   "notes": [
+    {
+     "pitch": "G4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 1.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 1.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 2.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 2.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 3.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 3.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 6.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 6.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 7.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 7.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 8.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 8.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 9.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 9.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 10.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 10.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 14.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 14.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 15.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "F4",
+     "start": 16.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 16.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 17.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 17.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 18.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 18.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 19.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 22.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 22.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C4",
+     "start": 23.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Pr-ší, pr-ší, jen se le-je, kam ko-ní-čky po-je-de-me?",
+    "Po-je-de-me na lu-ka, až ku-ka-čka za-ku-ká."
+   ]
+  },
+  {
+   "id": "vyletela-holubicka",
+   "title": "Vyletěla holubička",
+   "source_slug": "vyletela-holubicka",
+   "key": "D",
+   "tempo": 84,
+   "level": 3,
+   "hands": "both",
+   "beats_per_measure": 4.0,
+   "total_beats": 28.0,
+   "notes": [
+    {
+     "pitch": "D4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 1.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 1.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 2.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 2.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 3.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 3.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 4.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 5.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 6.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "B4",
+     "start": 8.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 9.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 10.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "G4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 14.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 14.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 15.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 15.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 16.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E4",
+     "start": 17.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 18.0,
+     "duration": 2.0
+    },
+    {
+     "pitch": "G4",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 22.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 22.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 23.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D4",
+     "start": 23.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "E4",
+     "start": 24.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "E4",
+     "start": 25.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 26.0,
+     "duration": 2.0
+    }
+   ],
+   "lyrics": [
+    "Vy-le-tě-la ho-lu-bič-ka ze ská-ly, ze ská-ly,",
+    "pro-bu-di-la mo-dré o-či ze spa-ní, pro-bu-di-la mo-dré o-či ze spa-ní."
+   ]
+  },
+  {
+   "id": "travicka-zelena",
+   "title": "Travička zelená",
+   "source_slug": "travicka-zelena",
+   "key": "G",
+   "tempo": 100,
+   "level": 3,
+   "hands": "both",
+   "beats_per_measure": 2.0,
+   "total_beats": 32.0,
+   "notes": [
+    {
+     "pitch": "B4",
+     "start": 0.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 0.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 1.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 2.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 2.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 3.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 6.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 6.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 7.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 7.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 8.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 8.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 9.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 10.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 10.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 14.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 14.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 15.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 16.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 16.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 17.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 17.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 18.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 18.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 19.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 19.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 22.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 22.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 23.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 23.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 24.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 24.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 25.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 26.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "D5",
+     "start": 26.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 27.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 28.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 28.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 29.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 29.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 30.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 30.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 31.0,
+     "duration": 0.5
+    }
+   ],
+   "lyrics": [
+    "Tra-vi-čka ze-le-ná, to je mo-je po-tě-še-ní, tra-vi-čka ze-le-ná, to je mo-je pe-ři-na.",
+    "Jak jen z~ja-ra za-čne pu-čit, tra-vi-čka ze-le-ná, to je mo-je pe-ři-na."
+   ]
+  },
+  {
+   "id": "ovcaci-ctveraci",
+   "title": "Ovčáci, čtveráci",
+   "source_slug": "ovcaci-ctveraci",
+   "key": "G",
+   "tempo": 112,
+   "level": 3,
+   "hands": "both",
+   "beats_per_measure": 2.0,
+   "total_beats": 20.0,
+   "notes": [
+    {
+     "pitch": "G4",
+     "start": 0.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 1.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 2.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 4.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 5.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D5",
+     "start": 6.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 8.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 8.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 9.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 9.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 10.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "C5",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 15.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 16.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 17.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 18.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "O-včá-ci, čtve-rá-ci! Vy jste na-ši vi-čku,",
+    "na-ši čo-čo-vi-čku vy-pá-sli!"
+   ]
+  },
+  {
+   "id": "kdyz-jsem-slouzil",
+   "title": "Když jsem já sloužil",
+   "source_slug": "kdyz-jsem-ja-slouzil",
+   "key": "G",
+   "tempo": 96,
+   "level": 4,
+   "hands": "both",
+   "beats_per_measure": 2.0,
+   "total_beats": 32.0,
+   "notes": [
+    {
+     "pitch": "G4",
+     "start": 0.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 1.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 1.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 2.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 3.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 4.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 4.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 5.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 5.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 6.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 8.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "A4",
+     "start": 9.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 9.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 10.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 11.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 12.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 12.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 13.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 14.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 16.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 16.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 17.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 17.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 18.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "G4",
+     "start": 19.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 19.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 20.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 20.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "F4",
+     "start": 21.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 21.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 22.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "D4",
+     "start": 24.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 24.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 25.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 25.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 26.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "C5",
+     "start": 27.0,
+     "duration": 1.0
+    },
+    {
+     "pitch": "B4",
+     "start": 28.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "B4",
+     "start": 28.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 29.0,
+     "duration": 0.5
+    },
+    {
+     "pitch": "A4",
+     "start": 29.5,
+     "duration": 0.5
+    },
+    {
+     "pitch": "G4",
+     "start": 30.0,
+     "duration": 1.0
+    }
+   ],
+   "lyrics": [
+    "Když jsem já slou-žil to prv-ní lé-to,",
+    "vy-slou-žil jsem si ku-řát-ko za to.",
+    "A to ku-ře krá-ko-ře, bě-há po dvo-ře,",
+    "má pa-nen-ka plá-če do-ma v~ko-mo-ře."
+   ]
+  }
+ ]
+}

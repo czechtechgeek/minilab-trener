@@ -1,0 +1,22 @@
+name: "MiniLab trenér"
+version: "0.1.0"
+slug: "minilab-trener"
+description: "Výukový trenér na klávesy pro Arturia MiniLab 3 - dětské písničky, akordy a arpeggiator."
+url: "https://github.com/czechtechgeek/minilab-trener"
+arch:
+  - aarch64
+  - amd64
+  - armv7
+
+# Ingress = panel v postranním panelu HA.
+# ingress_port musi odpovidat EXPOSE v Dockerfile i portu, na kterem server
+# skutecne posloucha.
+ingress: true
+ingress_port: 8100
+panel_icon: "mdi:piano"
+panel_title: "MiniLab trenér"
+panel_admin: false
+
+map:
+  - type: data
+    read_only: false

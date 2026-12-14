@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#20294e">
+<title>MiniLab trenér</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand">
+    <span class="logo">♪</span>
+    <span class="title">MiniLab trenér</span>
+    <span class="ver" id="ver"></span>
+  </div>
+
+  <div class="hud">
+    <div class="hud-item" title="Úroveň a zkušenosti">
+      <span class="hud-label">Level</span>
+      <span class="hud-value" id="hud-level">–</span>
+    </div>
+    <div class="hud-xp">
+      <div class="xp-track"><div class="xp-fill" id="xp-fill"></div></div>
+      <span class="xp-text" id="xp-text">–</span>
+    </div>
+    <div class="hud-item" title="Dny v řadě">
+      <span class="hud-label">Série</span>
+      <span class="hud-value" id="hud-streak">–</span>
+    </div>
+    <div class="hud-item" title="Kolik ještě vydržíš chyb v této lekci">
+      <span class="hud-label">Srdce</span>
+      <span class="hud-value hearts" id="hud-hearts">♥♥♥</span>
+    </div>
+  </div>
+
+  <div class="conn">
+    <button class="btn ghost" id="btn-sound" title="Změnit zvuk">Klavír</button>
+    <button class="btn ghost" id="btn-midi" title="Stav připojení kláves">Klávesy: hledám…</button>
+  </div>
+</header>
+
+<main>
+  <aside class="plan">
+    <div class="plan-head">
+      <h2>Plán</h2>
+      <button class="btn tiny ghost" id="btn-stats">Postup</button>
+    </div>
+    <div id="plan-tree" class="plan-tree"></div>
+  </aside>
+
+  <section class="stage">
+    <div class="lesson-head">
+      <div>
+        <h1 id="lesson-title">Vyber lekci vlevo</h1>
+        <p id="lesson-why" class="why"></p>
+      </div>
+      <div class="lesson-actions">
+        <button class="btn ghost" id="btn-metronome" title="Metronom">Metronom</button>
+        <button class="btn" id="btn-run" disabled>Spustit</button>
+      </div>
+    </div>
+
+    <canvas id="roll" class="roll"></canvas>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <div class="keyboard" id="keyboard"></div>
+    <div class="fx-strip" id="fx-strip" hidden></div>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-box">
+    <button class="sheet-close" id="sheet-close" aria-label="Zavřít">×</button>
+    <div id="sheet-body"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="vendor/Tone.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
